@@ -1,2 +1,2 @@
 Posergram, an Instagram clone, is a photo sharing social networking application, via which users can browse through, like and/or comment on other users' photos. Users can follow other users to add content to their feed, and amass followers themselves.
-[MVP List](https://github.com/dorotaaa/posergram/wiki/mvp-list)
+* [MVP List](https://github.com/dorotaaa/posergram/wiki/mvp-list)
