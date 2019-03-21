@@ -1,3 +1,5 @@
+Posergram, an Instagram clone, is a photo sharing social networking application, via which users can browse through, like and/or comment on other users' photos. Users can follow other users to add content to their feed, and amass followers themselves.
+
 1. Hosting on Heroku (03/26/2019)
 
 2. New account creation, login, and guest/demo login (03/26/2019, 2 days)
