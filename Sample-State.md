@@ -7,8 +7,7 @@
         username: "username",
         post_ids: [1,2,3,4],
         comment_ids: [1,2,3,4],
-        liked_posts: [9,30,22],
-        liked_comments: [7,3,15],
+        liked_photos: [9,30,22],
         profile_bio: "I'm a poser"
         followers: [1,2,3,4],
         following: [1,2,3,4]
