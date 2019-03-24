@@ -53,7 +53,6 @@
 | id  | integer     | not null, primary key   |
 | user_id     | integer     | not null, foreign key, indexed   |
 | following_id  | integer     |  not null, foreign key, indexed |
-| follows  | boolean     |  not null |
 | created_at  | string     | not null  |
 | updated_at     | string     | not null |
 
