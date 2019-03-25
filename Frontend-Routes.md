@@ -1,30 +1,24 @@
-### Components
-Root
-App
-*  NavBar
-*  Main Components
-*  Footer
-#### Main Components# ## 
-* /
-** root page
-*** PhotoIndex
-**** PhotoIndexItem
-* /signup
-** UserForm
-> 
-* /login
-** UserForm
++ `Root`
+  + `App`
+    + `NavBar`
+    +  Main Components
+    + `Footer`
 
-* /users/:userId
-** UserProfile
-*** UserPhotoIndex
-**** UserPhotoIndexItem
-
-* /photo/new
-** PhotoForm
-
-* /photos/:photoId
-** PhotoShow
-
-* /photos/:photoId/edit
-** PhotoEditForm
++ `/`
+  + `root page`
+  + `PhotoIndex`
+  + `PhotoIndexItem`
++ `/login`
+  + `UserForm`
++ `/signup`
+  + `UserForm`
++ `/users/:userId`
+  + `UserProfile`
+  + `UserProfileIndex`
+    + `UserProfileIndexItem`
++ `/photo/new`
+  + `PhotoForm`
++ `/photos/:photoId`
+  + `PhotoShow`
++ `/photos/:photoId/edit`
+  + `PhotoEditForm`
