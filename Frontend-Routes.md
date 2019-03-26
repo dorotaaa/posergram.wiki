@@ -7,7 +7,12 @@
 + `/`
   + `root page`
   + `PhotoIndex`
-  + `PhotoIndexItem`
+    +  `SideBarComponent`
+    + `PhotoIndexItem`
+       + `Photo`
+       + `PhotoButtons`
+       + `PhotoComments`
+       + `AddCommentForm`
 + `/login`
   + `UserForm`
 + `/signup`
